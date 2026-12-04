@@ -4,10 +4,10 @@
  *
  * Behaviour
  *  - On every visit the chip is there straight away, bottom-right, on phones and
- *    desktop: "+3  Bigger group? More rooms nearby".
+ *    desktop: "+4  Bigger group? More rooms nearby".
  *  - Tap the chip -> panel opens (bottom sheet on phones, small popover on desktop)
- *    listing the 3 managed stays with WhatsApp + Call.
- *  - Close the panel or dismiss the chip -> it shrinks to a small "+3 more stays"
+ *    listing the 4 managed stays with WhatsApp + Call.
+ *  - Close the panel or dismiss the chip -> it shrinks to a small "+4 more stays"
  *    pill in the same corner for the rest of the visit, so it can always be reopened.
  *
  * Install: add a deferred script tag for /kh-more-stays.js just before the closing body tag.
@@ -26,17 +26,18 @@
     callLabel: "83300 94302",
     storageKey: "khh_more_stays_v1",   // only used by reset() to clear what older versions stored
     loadFonts: true,                   // loads Inter Tight + Source Serif 4 from Google Fonts when the chip first appears
-    chip: { badge: "+3", label: "Bigger group? More rooms nearby", compact: "more stays" },
+    chip: { badge: "+4", label: "Bigger group? More rooms nearby", compact: "more stays" },
     eyebrow: "Kannur Hills Homestay",
     headline: "Coming as a bigger group? We have more room.",
-    intro: "Thushara is our own home. We also run these three stays nearby, sleeping up to 9 guests. Message us to check dates and rates.",
+    intro: "Thushara is our own home. We also run these four stays nearby, sleeping up to 10 guests. Message us to check dates and rates.",
     stays: [
+      { name: "Abhi\u2019s Homestay", place: "Ottathai, Alakode", detail: "4 BHK villa", guests: 10 },
       { name: "Anna\u2019s Homestay", place: "Vellad town", detail: "1 BHK and 2 BHK (AC) flats", guests: 6 },
       { name: "Happy Homes", place: "Alakode town", detail: "Executive AC rooms with pantry, non-AC rooms too", guests: 9 },
       { name: "Happy Homes", place: "Karunapuram", detail: "2 BHK (AC) flat", guests: 6 }
     ],
     note: "Extra bed available at every stay.",
-    waMessage: "Hi! I saw on your website that you also manage Anna\u2019s Homestay and Happy Homes. Could you share availability and rates? We are __ guests, dates __.",
+    waMessage: "Hi! I saw on your website that you also manage Anna\u2019s Homestay, Happy Homes and Abhi\u2019s Homestay. Could you share availability and rates? We are __ guests, dates __.",
     owners: {
       show: true,
       lead: "Own a vacant house nearby?",
