@@ -299,9 +299,11 @@ export const GUIDES = {
     path: "/palakkayam-thattu",
     name: "Palakkayam Thattu",
     title: "Palakkayam Thattu: Visitor Guide & Nearest Homestay",
-    seoTitle: "Palakkayam Thattu Homestay & Travel Guide | Thushara",
+    seoTitle: "Palakkayam Thattu Guide: Best Time, Jeep & Monsoon Tips",
     seoDescription:
-      "Palakkayam Thattu guide: best time, driving up or hiring a jeep, monsoon tips, plus the closest stay: Thushara Homestay, an AC cottage 8 km away.",
+      "Plan your Palakkayam Thattu trip: best time for sunrise, jeep vs own car, the road up and monsoon tips. Stay 8 km away at Thushara Homestay.",
+    // Article headline in the JSON-LD (the visible page heading is `title`)
+    headline: "Palakkayam Thattu Guide: Best Time, Jeep & Monsoon Tips",
     km: 8,
     og: "/images/og/og-palakkayam-thattu-guide.jpg",
     lede: "Palakkayam Thattu is one of North Kerala's most loved hill destinations: a misty tabletop viewpoint about 3,500 ft up in the Western Ghats, near Alakode and Naduvil in Kannur district. Thushara Homestay is just 8 km away, one of the closest comfortable stays to the viewpoint, and we can arrange a jeep for your trip.",
@@ -322,16 +324,18 @@ export const GUIDES = {
       { q: "What else can I visit nearby?", a: "Combine your trip with Kuttippullu (8 km) and Paithalmala (15 km from the homestay) for a full hill-country weekend. Ezharakund and Kappimala waterfalls are also close by." },
     ],
     related: "paithalmala",
-    updated: "2026-11-11",
+    updated: "2026-12-04",
   },
   paithalmala: {
     slug: "paithalmala",
     path: "/paithalmala",
     name: "Paithalmala",
     title: "Paithalmala: Trekking Guide & Nearest Homestay",
-    seoTitle: "Paithalmala Trek Guide & Homestay 15 km Away | Thushara",
+    seoTitle: "Paithalmala Trek Guide: Best Time, Route & How to Reach",
     seoDescription:
-      "Paithalmala trek guide: best time, weather by season, Paithalmala vs Ranipuram and how to reach, plus Thushara Homestay, an AC cottage 15 km away.",
+      "Paithalmala trek guide: best season, the 5–6 km trail from Pottenplave, weather by season and how to reach from Kannur. Stay 15 km away at Thushara.",
+    // Article headline in the JSON-LD (the visible page heading is `title`)
+    headline: "Paithalmala Trek Guide: Best Time, Route & How to Reach",
     km: 15,
     og: "/images/og/og-paithalmala-guide.jpg",
     lede: "Paithalmala is the highest hill in Kannur district, about 1,370 metres above sea level near the Kerala–Karnataka border. It's known for its forest trek and the watchtower at the summit, and it's a must-do for nature lovers in North Kerala. Thushara Homestay is 15 km away, an easy base for an early-morning start.",
@@ -353,7 +357,7 @@ export const GUIDES = {
       { q: "Can I combine Paithalmala and Palakkayam Thattu in one trip?", a: "Yes. Many guests trek Paithalmala in the morning and watch the sunset from Palakkayam Thattu, 8 km from the homestay." },
     ],
     related: "palakkayam-thattu",
-    updated: "2026-11-11",
+    updated: "2026-12-04",
   },
   "things-to-do-near-alakode": {
     slug: "things-to-do-near-alakode",
